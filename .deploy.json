@@ -1,0 +1,11 @@
+{
+  "branch": "main",
+  "theme_dir": ".",
+  "version_source": "style.css",
+  "version_files": ["style.css", "package.json", "CHANGELOG.md"],
+  "build": "npm run production",
+  "node": "22",
+  "lint": "php -l",
+  "output": "dist",
+  "notes": "Asset ?ver= uses the theme Version (functions.php), so bump it on every deploy. package-lock.json is gitignored: a build can pull newer jQuery/Bootstrap into dist/main.js — check dist/main.js.LICENSE.txt."
+}
