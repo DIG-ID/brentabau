@@ -16,7 +16,9 @@
                             <li class="swiper-slide"><a href="<?php echo $row['logo_link']; ?>">
                              <?php   
                              echo wp_get_attachment_image( $image, 'full' );
-                             echo wpautop( $row['caption'] );
+                             if ( ! empty( $row['caption'] ) ) {
+                                 echo wpautop( $row['caption'] );
+                             }
                             ?> </a></li>
                         <?php }
                         echo '</ul>';
